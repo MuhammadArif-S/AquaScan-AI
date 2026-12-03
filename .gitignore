@@ -1,0 +1,24 @@
+# Hugging Face dataset
+dataset/
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Cache and generated outputs
+.cache/
+outputs/
+
+# ZIP files
+*.zip
+
+# Temporary files
+*.tmp
